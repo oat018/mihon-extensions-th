@@ -11,13 +11,13 @@
         "name": "Kairew",
         "packageName": "eu.kanade.tachiyomi.extension.thnew.kairew",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/apk/mihon-thnew-kairew-v1.6.4.apk",
+          "apkUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/apk/mihon-thnew-kairew-v1.6.5.apk",
           "iconUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/icon/eu.kanade.tachiyomi.extension.thnew.kairew.png",
-          "jarUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/jar/mihon-thnew-kairew-v1.6.4.jar"
+          "jarUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/jar/mihon-thnew-kairew-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -32,13 +32,13 @@
         "name": "Up-Manga",
         "packageName": "eu.kanade.tachiyomi.extension.thnew.upmanga",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/apk/mihon-thnew-upmanga-v1.6.4.apk",
+          "apkUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/apk/mihon-thnew-upmanga-v1.6.5.apk",
           "iconUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/icon/eu.kanade.tachiyomi.extension.thnew.upmanga.png",
-          "jarUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/jar/mihon-thnew-upmanga-v1.6.4.jar"
+          "jarUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/jar/mihon-thnew-upmanga-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -53,13 +53,13 @@
         "name": "Speed Doujin",
         "packageName": "eu.kanade.tachiyomi.extension.thnew.speeddoujin",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/apk/mihon-thnew-speeddoujin-v1.6.4.apk",
+          "apkUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/apk/mihon-thnew-speeddoujin-v1.6.5.apk",
           "iconUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/icon/eu.kanade.tachiyomi.extension.thnew.speeddoujin.png",
-          "jarUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/jar/mihon-thnew-speeddoujin-v1.6.4.jar"
+          "jarUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/jar/mihon-thnew-speeddoujin-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -74,13 +74,13 @@
         "name": "FluxToon",
         "packageName": "eu.kanade.tachiyomi.extension.thnew.fluxtoon",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/apk/mihon-thnew-fluxtoon-v1.6.4.apk",
+          "apkUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/apk/mihon-thnew-fluxtoon-v1.6.5.apk",
           "iconUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/icon/eu.kanade.tachiyomi.extension.thnew.fluxtoon.png",
-          "jarUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/jar/mihon-thnew-fluxtoon-v1.6.4.jar"
+          "jarUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/jar/mihon-thnew-fluxtoon-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -95,13 +95,13 @@
         "name": "WhyToon",
         "packageName": "eu.kanade.tachiyomi.extension.thnew.whytoon",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/apk/mihon-thnew-whytoon-v1.6.4.apk",
+          "apkUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/apk/mihon-thnew-whytoon-v1.6.5.apk",
           "iconUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/icon/eu.kanade.tachiyomi.extension.thnew.whytoon.png",
-          "jarUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/jar/mihon-thnew-whytoon-v1.6.4.jar"
+          "jarUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/jar/mihon-thnew-whytoon-v1.6.5.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
