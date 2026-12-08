@@ -1,7 +1,7 @@
 # Mihon Extensions TH
 
-This public repository contains signed APKs, JVM JARs, and the Mihon index for four Thai
-extensions: Kairew, Up-Manga, Speed Doujin, and FluxToon.
+This public repository contains signed APKs, JVM JARs, and the Mihon index for five Thai
+extensions: Kairew, Up-Manga, Speed Doujin, FluxToon, and WhyToon.
 Their source code and publish workflow are in the independent private repository
 [`kaoitp/mihon-extensions-source`](https://github.com/kaoitp/mihon-extensions-source).
 
@@ -18,7 +18,7 @@ source IDs, and a new signing certificate. Previously installed extensions
 will not update to them; install the new versions and migrate or re-add library
 entries as needed.
 
-Nekopost, ReadRealm, WhyToon, and 1668Manga are available from
+Nekopost, ReadRealm, and 1668Manga are available from
 [Keiyoushi](https://github.com/keiyoushi/extensions). Its extensions have
 different source IDs. Install them and migrate any library entries in Mihon.
 

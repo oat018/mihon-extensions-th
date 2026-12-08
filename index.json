@@ -90,6 +90,27 @@
             "homeUrl": "https://fluxtoon.com"
           }
         ]
+      },
+      {
+        "name": "WhyToon",
+        "packageName": "eu.kanade.tachiyomi.extension.thnew.whytoon",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/apk/mihon-thnew-whytoon-v1.6.4.apk",
+          "iconUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/icon/eu.kanade.tachiyomi.extension.thnew.whytoon.png",
+          "jarUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/jar/mihon-thnew-whytoon-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1474460404269508209",
+            "name": "WhyToon",
+            "language": "th",
+            "homeUrl": "https://whytoon.com"
+          }
+        ]
       }
     ]
   }
