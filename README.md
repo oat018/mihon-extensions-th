@@ -1,7 +1,7 @@
 # Mihon Extensions TH
 
-This public repository contains signed APKs, JVM JARs, and the Mihon index for three Thai
-extensions: Kairew, Up-Manga, and Speed Doujin.
+This public repository contains signed APKs, JVM JARs, and the Mihon index for four Thai
+extensions: Kairew, Up-Manga, Speed Doujin, and FluxToon.
 Their source code and publish workflow are in the independent private repository
 [`kaoitp/mihon-extensions-source`](https://github.com/kaoitp/mihon-extensions-source).
 

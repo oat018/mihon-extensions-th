@@ -69,6 +69,27 @@
             "homeUrl": "https://www.speed-doujin.com"
           }
         ]
+      },
+      {
+        "name": "FluxToon",
+        "packageName": "eu.kanade.tachiyomi.extension.thnew.fluxtoon",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/apk/mihon-thnew-fluxtoon-v1.6.4.apk",
+          "iconUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/icon/eu.kanade.tachiyomi.extension.thnew.fluxtoon.png",
+          "jarUrl": "https://raw.githubusercontent.com/oat018/mihon-extensions-th/repo/jar/mihon-thnew-fluxtoon-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "3675838004807710643",
+            "name": "FluxToon",
+            "language": "th",
+            "homeUrl": "https://fluxtoon.com"
+          }
+        ]
       }
     ]
   }
